@@ -1,0 +1,80 @@
+'use strict';
+/*
+ * Wikipedia article to use for each record's photo. Only records whose title differs
+ * from the article name are listed; everything else uses its own title.
+ */
+module.exports = {
+  // India (original records)
+  'Hampi — Vijayanagara': 'Hampi',
+  'Sun Temple, Konark': 'Konark Sun Temple',
+  'Meenakshi Amman Temple': 'Meenakshi Temple',
+  'Brihadeeswarar Temple, Thanjavur': 'Brihadisvara Temple, Thanjavur',
+  'Great Stupa at Sanchi': 'Sanchi Stupa',
+  'Chettinad Cuisine': 'Chettinad cuisine',
+  'The Ghats of Varanasi': 'Ghats in Varanasi',
+  'Ajrakh Block Printing of Kutch': 'Ajrakh',
+  // Africa
+  'Pyramids of Giza': 'Giza pyramid complex',
+  'Abu Simbel Temples': 'Abu Simbel temples',
+  'Karnak Temple Complex': 'Karnak',
+  'Egyptian Museum, Cairo': 'Egyptian Museum',
+  'Rock-Hewn Churches of Lalibela': 'Lalibela',
+  'Great Mosque of Djenne': 'Great Mosque of Djenné',
+  'Medina of Fez': 'Fes el Bali',
+  'Goree Island': 'Gorée',
+  'Ethiopian Coffee Ceremony': 'Coffee ceremony',
+  // Middle East
+  'Persian Carpet Weaving': 'Persian carpet',
+  'Gobekli Tepe': 'Göbekli Tepe',
+  'Goreme and the Rock Sites of Cappadocia': 'Göreme National Park',
+  'Hegra (Mada\'in Salih)': 'Hegra (Saudi Arabia)',
+  // Europe
+  'Knossos Palace': 'Knossos',
+  'Meteora Monasteries': 'Meteora',
+  'Venice and its Lagoon': 'Venice',
+  'Uffizi Gallery': 'Uffizi',
+  'Piazza dei Miracoli, Pisa': 'Piazza dei Miracoli',
+  'Sagrada Familia': 'Sagrada Família',
+  'Cathedral of Santiago de Compostela': 'Santiago de Compostela Cathedral',
+  'Las Fallas of Valencia': 'Falles',
+  'Running of the Bulls, San Fermin': 'Running of the bulls',
+  'Louvre Museum': 'Louvre',
+  'Lascaux Cave': 'Lascaux',
+  'The Gastronomic Meal of the French': 'French cuisine',
+  'Historic Centre of Prague': 'Prague',
+  'Old City of Dubrovnik': 'Dubrovnik',
+  'Moscow Kremlin and Red Square': 'Moscow Kremlin',
+  'The State Hermitage Museum': 'Hermitage Museum',
+  'Neapolitan Pizza Making': 'Neapolitan pizza',
+  'Murano Glassmaking': 'Murano glass',
+  // Asia
+  'The Forbidden City': 'Forbidden City',
+  'Batik of Indonesia': 'Batik',
+  'Songkran Festival': 'Songkran',
+  'Hoi An Ancient Town': 'Hội An',
+  'Imperial City of Hue': 'Imperial City, Huế',
+  'Kinkaku-ji, the Golden Pavilion': 'Kinkaku-ji',
+  'Todai-ji': 'Tōdai-ji',
+  'Japanese Tea Ceremony': 'Japanese tea ceremony',
+  'Washoku: Japanese Cuisine': 'Washoku',
+  'Bulguksa Temple': 'Bulguksa',
+  'Kimjang: Making Kimchi': 'Kimjang',
+  'Naadam Festival': 'Naadam',
+  'Temple of the Sacred Tooth Relic': 'Temple of the Tooth',
+  'Paro Taktsang (Tiger\'s Nest)': 'Paro Taktsang',
+  'Registan, Samarkand': 'Registan',
+  // Americas
+  'Andean Textiles of Chinchero': 'Chinchero',
+  'Chichen Itza': 'Chichén Itzá',
+  'National Museum of Anthropology': 'National Museum of Anthropology (Mexico)',
+  'Traditional Mexican Cuisine': 'Mexican cuisine',
+  'Rapa Nui (Easter Island)': 'Easter Island',
+  'Christ the Redeemer': 'Christ the Redeemer (statue)',
+  'The Metropolitan Museum of Art': 'Metropolitan Museum of Art',
+  'Mesa Verde': 'Mesa Verde National Park',
+  'Cahokia Mounds': 'Cahokia',
+  // Oceania
+  'Uluru and the Anangu': 'Uluru',
+  'Haka and Maori Performing Arts': 'Haka',
+  'Polynesian Voyaging and Wayfinding': 'Polynesian navigation'
+};
