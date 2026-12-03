@@ -1,0 +1,1 @@
+"node_modules/`ndata/`npublic/uploads/`n.env`n*.log" | Out-File -Encoding ascii .gitignore
